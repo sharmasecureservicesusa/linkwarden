@@ -67,7 +67,7 @@
     "next-i18next": "^15.3.0",
     "node-fetch": "^2.7.0",
     "nodemailer": "^10.1.4",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "playwright": "1.57.0",
     "posthog-js": "1.438.13",
     "posthog-node": "5.56.4",
