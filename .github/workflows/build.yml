@@ -1,8 +1,6 @@
 name: Build
 
-on:
-  workflow_call:
-
+on: workflow_dispatch
 jobs:
   web:
     name: Web app
