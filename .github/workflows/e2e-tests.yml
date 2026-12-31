@@ -1,17 +1,6 @@
 name: E2E tests
 
-on:
-  workflow_call:
-    inputs:
-      suite:
-        description: e2e-web, e2e-email or e2e-extension (see .github/scripts/test-areas.mjs).
-        type: string
-        required: true
-      areas:
-        description: JSON list of the suite's areas to run, one check each.
-        type: string
-        required: true
-
+on: workflow_dispatch
 jobs:
   e2e:
     name: ${{ matrix.area }}
