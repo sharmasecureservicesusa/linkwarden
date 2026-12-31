@@ -1,12 +1,6 @@
 name: Close Inactive Issues
 
-on:
-  schedule:
-    - cron: '0 0 * * *' # Runs daily at 00:00 UTC
-  workflow_dispatch: # Allows manual runs from the Actions tab
-
-# A manual run started during the nightly one waits for it instead of
-# commenting on the same issues twice.
+on: workflow_dispatch
 concurrency:
   group: close-inactive-issues
 
