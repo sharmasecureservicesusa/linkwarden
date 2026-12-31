@@ -1,13 +1,6 @@
 name: Integration tests
 
-on:
-  workflow_call:
-    inputs:
-      areas:
-        description: JSON list of the areas to run, one check each (see .github/scripts/test-areas.mjs).
-        type: string
-        required: true
-
+on: workflow_dispatch
 jobs:
   integration:
     name: ${{ matrix.area }}
