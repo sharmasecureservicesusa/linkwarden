@@ -1,33 +1,6 @@
 name: Mobile (build & submit)
 
-on:
-  workflow_dispatch:
-    inputs:
-      ios:
-        description: iOS
-        type: choice
-        options:
-          - Build & submit to App Store Connect
-          - Build only
-          - Skip
-        default: Build & submit to App Store Connect
-      aab:
-        description: Android (AAB)
-        type: choice
-        options:
-          - Build & submit to Google Play Console
-          - Build only
-          - Skip
-        default: Build & submit to Google Play Console
-      apk:
-        description: Android (APK)
-        type: choice
-        options:
-          - Build & submit a new GitHub release
-          - Build only
-          - Skip
-        default: Build & submit a new GitHub release
-
+on: workflow_dispatch
 concurrency:
   group: mobile-release
   cancel-in-progress: false
