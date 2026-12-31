@@ -12,12 +12,7 @@ name: Manage i18n pull requests
 # There's deliberately no concurrency group: group names are shared across the
 # repository, so a fork's pull request could use the same name to cancel these
 # runs. Each run checks instead whether it's still for the latest push.
-on:
-  pull_request:
-    # edited covers a pull request whose base branch is changed to main.
-    types: [opened, reopened, synchronize, ready_for_review, edited]
-  workflow_dispatch:
-
+on: workflow_dispatch
 permissions:
   contents: write
   statuses: write
