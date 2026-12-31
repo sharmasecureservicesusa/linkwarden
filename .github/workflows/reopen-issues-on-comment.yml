@@ -2,10 +2,7 @@ name: Reopen Issues on Comment
 
 # GitHub only lets people without write access reopen issues they closed
 # themselves, so a comment on an issue close-inactive-issues.yml closed reopens it.
-on:
-  issue_comment:
-    types: [created]
-
+on: workflow_dispatch
 permissions:
   issues: write
 
