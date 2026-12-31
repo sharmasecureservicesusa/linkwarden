@@ -1,21 +1,6 @@
 name: Extension (build)
 
-on:
-  workflow_dispatch:
-    inputs:
-      chrome:
-        description: Build the Chrome package
-        type: boolean
-        default: true
-      firefox:
-        description: Build the Firefox package and its AMO source archive
-        type: boolean
-        default: true
-      safari:
-        description: Build and sign the Safari .pkg for App Store Connect
-        type: boolean
-        default: true
-
+on: workflow_dispatch
 concurrency:
   group: extension-build
   cancel-in-progress: false
